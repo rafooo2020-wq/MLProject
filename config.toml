@@ -1,0 +1,12 @@
+# Put this file at:  <project folder>/.streamlit/config.toml
+# It sets a light theme that matches the app's colors.
+
+[theme]
+base = "light"
+primaryColor = "#0F766E"
+backgroundColor = "#F4F6F8"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#14202E"
+
+[browser]
+gatherUsageStats = false
